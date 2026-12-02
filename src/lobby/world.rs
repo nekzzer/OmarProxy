@@ -110,7 +110,7 @@ pub fn player_info(uuid: uuid::Uuid, name: &str) -> BytesMut {
     b
 }
 
-const FLOOR_PALETTE: [i32; 5] = [0, 13280, 14836, 14837, 12690];
+const PALETTE: [i32; 9] = [0, 13280, 14836, 14837, 12690, 9526, 14831, 14838, 2137];
 
 fn floor_tile(x: i32, z: i32) -> u64 {
     let dx = (x - 8).abs();
@@ -140,22 +140,35 @@ pub fn chunk(x: i32, z: i32) -> BytesMut {
     write_varint(&mut b, 0);
     let mut sections = BytesMut::new();
     for section in 0..24 {
-        if section == 8 {
-            sections.put_i16(256);
+        let base_y = -64 + section * 16;
+        let mut words = [0u64; 256];
+        let mut count = 0i16;
+        if (64..128).contains(&base_y) {
+            for (w, word) in words.iter_mut().enumerate() {
+                let (y, lz) = (base_y + w as i32 / 16, w as i32 % 16);
+                for lx in 0..16 {
+                    let (bx, bz) = (x * 16 + lx, z * 16 + lz);
+                    let id = if y == 64 {
+                        floor_tile(bx, bz)
+                    } else {
+                        super::parkour::block(bx, y, bz) as u64
+                    };
+                    if id != 0 {
+                        count += 1;
+                        *word |= id << (lx * 4);
+                    }
+                }
+            }
+        }
+        if count > 0 {
+            sections.put_i16(count);
             sections.put_u8(4);
-            write_varint(&mut sections, FLOOR_PALETTE.len() as i32);
-            for state in FLOOR_PALETTE {
+            write_varint(&mut sections, PALETTE.len() as i32);
+            for state in PALETTE {
                 write_varint(&mut sections, state);
             }
-            for word in 0..256 {
-                let packed = if word < 16 {
-                    (0..16).fold(0, |packed, local_x| {
-                        packed | (floor_tile(x * 16 + local_x, z * 16 + word) << (local_x * 4))
-                    })
-                } else {
-                    0
-                };
-                sections.put_u64(packed);
+            for word in words {
+                sections.put_u64(word);
             }
         } else {
             sections.put_i16(0);
@@ -278,10 +291,10 @@ mod tests {
     use std::io::Cursor;
     #[test]
     fn chunk_sections_have_implicit_palette_lengths() {
-        let b = chunk(1, 1);
+        let b = chunk(2, 2);
         let mut c = Cursor::new(&b[10..]);
-        let size = read_varint(&mut c).unwrap();
-        assert_eq!(size, 23 * 6 + 2063);
+        let size = read_varint(&mut c).unwrap() as usize;
+        assert_eq!(size, 23 * 6 + 2071);
     }
     #[test]
     fn command_tree_contains_spawn() {
