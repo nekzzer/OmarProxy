@@ -1,0 +1,8 @@
+/target
+/logs/
+/data/accounts*
+*.pid
+*.zip
+/bebraproxy/
+.idea/
+.vscode/

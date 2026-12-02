@@ -1,0 +1,2512 @@
+{
+  "source": "1.21.11",
+  "warning": "Matching schemas do not imply matching registry IDs or semantics.",
+  "targets": {
+    "1.21.4": {
+      "version": {
+        "minecraftVersion": "1.21.4",
+        "version": 769,
+        "majorVersion": "1.21",
+        "releaseType": "release"
+      },
+      "states": {
+        "login/toClient": {
+          "disconnect": {
+            "source_id": "0x00",
+            "target_id": "0x00",
+            "schema_equal": true
+          },
+          "encryption_begin": {
+            "source_id": "0x01",
+            "target_id": "0x01",
+            "schema_equal": true
+          },
+          "success": {
+            "source_id": "0x02",
+            "target_id": "0x02",
+            "schema_equal": true
+          },
+          "compress": {
+            "source_id": "0x03",
+            "target_id": "0x03",
+            "schema_equal": true
+          },
+          "login_plugin_request": {
+            "source_id": "0x04",
+            "target_id": "0x04",
+            "schema_equal": true
+          },
+          "cookie_request": {
+            "source_id": "0x05",
+            "target_id": "0x05",
+            "schema_equal": true
+          }
+        },
+        "login/toServer": {
+          "login_start": {
+            "source_id": "0x00",
+            "target_id": "0x00",
+            "schema_equal": true
+          },
+          "encryption_begin": {
+            "source_id": "0x01",
+            "target_id": "0x01",
+            "schema_equal": true
+          },
+          "login_plugin_response": {
+            "source_id": "0x02",
+            "target_id": "0x02",
+            "schema_equal": true
+          },
+          "login_acknowledged": {
+            "source_id": "0x03",
+            "target_id": "0x03",
+            "schema_equal": true
+          },
+          "cookie_response": {
+            "source_id": "0x04",
+            "target_id": "0x04",
+            "schema_equal": true
+          }
+        },
+        "configuration/toClient": {
+          "cookie_request": {
+            "source_id": "0x00",
+            "target_id": "0x00",
+            "schema_equal": true
+          },
+          "custom_payload": {
+            "source_id": "0x01",
+            "target_id": "0x01",
+            "schema_equal": true
+          },
+          "disconnect": {
+            "source_id": "0x02",
+            "target_id": "0x02",
+            "schema_equal": true
+          },
+          "finish_configuration": {
+            "source_id": "0x03",
+            "target_id": "0x03",
+            "schema_equal": true
+          },
+          "keep_alive": {
+            "source_id": "0x04",
+            "target_id": "0x04",
+            "schema_equal": true
+          },
+          "ping": {
+            "source_id": "0x05",
+            "target_id": "0x05",
+            "schema_equal": true
+          },
+          "reset_chat": {
+            "source_id": "0x06",
+            "target_id": "0x06",
+            "schema_equal": true
+          },
+          "registry_data": {
+            "source_id": "0x07",
+            "target_id": "0x07",
+            "schema_equal": true
+          },
+          "remove_resource_pack": {
+            "source_id": "0x08",
+            "target_id": "0x08",
+            "schema_equal": true
+          },
+          "add_resource_pack": {
+            "source_id": "0x09",
+            "target_id": "0x09",
+            "schema_equal": true
+          },
+          "store_cookie": {
+            "source_id": "0x0a",
+            "target_id": "0x0a",
+            "schema_equal": true
+          },
+          "transfer": {
+            "source_id": "0x0b",
+            "target_id": "0x0b",
+            "schema_equal": true
+          },
+          "feature_flags": {
+            "source_id": "0x0c",
+            "target_id": "0x0c",
+            "schema_equal": true
+          },
+          "tags": {
+            "source_id": "0x0d",
+            "target_id": "0x0d",
+            "schema_equal": true
+          },
+          "select_known_packs": {
+            "source_id": "0x0e",
+            "target_id": "0x0e",
+            "schema_equal": true
+          },
+          "custom_report_details": {
+            "source_id": "0x0f",
+            "target_id": "0x0f",
+            "schema_equal": true
+          },
+          "server_links": {
+            "source_id": "0x10",
+            "target_id": "0x10",
+            "schema_equal": true
+          },
+          "clear_dialog": {
+            "source_id": "0x11",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "show_dialog": {
+            "source_id": "0x12",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "code_of_conduct": {
+            "source_id": "0x13",
+            "target_id": null,
+            "schema_equal": false
+          }
+        },
+        "configuration/toServer": {
+          "settings": {
+            "source_id": "0x00",
+            "target_id": "0x00",
+            "schema_equal": true
+          },
+          "cookie_response": {
+            "source_id": "0x01",
+            "target_id": "0x01",
+            "schema_equal": true
+          },
+          "custom_payload": {
+            "source_id": "0x02",
+            "target_id": "0x02",
+            "schema_equal": true
+          },
+          "finish_configuration": {
+            "source_id": "0x03",
+            "target_id": "0x03",
+            "schema_equal": true
+          },
+          "keep_alive": {
+            "source_id": "0x04",
+            "target_id": "0x04",
+            "schema_equal": true
+          },
+          "pong": {
+            "source_id": "0x05",
+            "target_id": "0x05",
+            "schema_equal": true
+          },
+          "resource_pack_receive": {
+            "source_id": "0x06",
+            "target_id": "0x06",
+            "schema_equal": true
+          },
+          "select_known_packs": {
+            "source_id": "0x07",
+            "target_id": "0x07",
+            "schema_equal": true
+          },
+          "custom_click_action": {
+            "source_id": "0x08",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "accept_code_of_conduct": {
+            "source_id": "0x09",
+            "target_id": null,
+            "schema_equal": false
+          }
+        },
+        "play/toClient": {
+          "bundle_delimiter": {
+            "source_id": "0x00",
+            "target_id": "0x00",
+            "schema_equal": true
+          },
+          "spawn_entity": {
+            "source_id": "0x01",
+            "target_id": "0x01",
+            "schema_equal": false
+          },
+          "animation": {
+            "source_id": "0x02",
+            "target_id": "0x03",
+            "schema_equal": true
+          },
+          "statistics": {
+            "source_id": "0x03",
+            "target_id": "0x04",
+            "schema_equal": true
+          },
+          "acknowledge_player_digging": {
+            "source_id": "0x04",
+            "target_id": "0x05",
+            "schema_equal": true
+          },
+          "block_break_animation": {
+            "source_id": "0x05",
+            "target_id": "0x06",
+            "schema_equal": true
+          },
+          "tile_entity_data": {
+            "source_id": "0x06",
+            "target_id": "0x07",
+            "schema_equal": true
+          },
+          "block_action": {
+            "source_id": "0x07",
+            "target_id": "0x08",
+            "schema_equal": true
+          },
+          "block_change": {
+            "source_id": "0x08",
+            "target_id": "0x09",
+            "schema_equal": true
+          },
+          "boss_bar": {
+            "source_id": "0x09",
+            "target_id": "0x0a",
+            "schema_equal": true
+          },
+          "difficulty": {
+            "source_id": "0x0a",
+            "target_id": "0x0b",
+            "schema_equal": false
+          },
+          "chunk_batch_finished": {
+            "source_id": "0x0b",
+            "target_id": "0x0c",
+            "schema_equal": true
+          },
+          "chunk_batch_start": {
+            "source_id": "0x0c",
+            "target_id": "0x0d",
+            "schema_equal": true
+          },
+          "chunk_biomes": {
+            "source_id": "0x0d",
+            "target_id": "0x0e",
+            "schema_equal": true
+          },
+          "clear_titles": {
+            "source_id": "0x0e",
+            "target_id": "0x0f",
+            "schema_equal": true
+          },
+          "tab_complete": {
+            "source_id": "0x0f",
+            "target_id": "0x10",
+            "schema_equal": true
+          },
+          "declare_commands": {
+            "source_id": "0x10",
+            "target_id": "0x11",
+            "schema_equal": false
+          },
+          "close_window": {
+            "source_id": "0x11",
+            "target_id": "0x12",
+            "schema_equal": true
+          },
+          "window_items": {
+            "source_id": "0x12",
+            "target_id": "0x13",
+            "schema_equal": false
+          },
+          "craft_progress_bar": {
+            "source_id": "0x13",
+            "target_id": "0x14",
+            "schema_equal": true
+          },
+          "set_slot": {
+            "source_id": "0x14",
+            "target_id": "0x15",
+            "schema_equal": false
+          },
+          "cookie_request": {
+            "source_id": "0x15",
+            "target_id": "0x16",
+            "schema_equal": true
+          },
+          "set_cooldown": {
+            "source_id": "0x16",
+            "target_id": "0x17",
+            "schema_equal": true
+          },
+          "chat_suggestions": {
+            "source_id": "0x17",
+            "target_id": "0x18",
+            "schema_equal": true
+          },
+          "custom_payload": {
+            "source_id": "0x18",
+            "target_id": "0x19",
+            "schema_equal": true
+          },
+          "damage_event": {
+            "source_id": "0x19",
+            "target_id": "0x1a",
+            "schema_equal": true
+          },
+          "debug_block_value": {
+            "source_id": "0x1a",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "debug_chunk_value": {
+            "source_id": "0x1b",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "debug_entity_value": {
+            "source_id": "0x1c",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "debug_event": {
+            "source_id": "0x1d",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "debug_sample": {
+            "source_id": "0x1e",
+            "target_id": "0x1b",
+            "schema_equal": true
+          },
+          "hide_message": {
+            "source_id": "0x1f",
+            "target_id": "0x1c",
+            "schema_equal": true
+          },
+          "kick_disconnect": {
+            "source_id": "0x20",
+            "target_id": "0x1d",
+            "schema_equal": true
+          },
+          "profileless_chat": {
+            "source_id": "0x21",
+            "target_id": "0x1e",
+            "schema_equal": true
+          },
+          "entity_status": {
+            "source_id": "0x22",
+            "target_id": "0x1f",
+            "schema_equal": true
+          },
+          "sync_entity_position": {
+            "source_id": "0x23",
+            "target_id": "0x20",
+            "schema_equal": true
+          },
+          "explosion": {
+            "source_id": "0x24",
+            "target_id": "0x21",
+            "schema_equal": false
+          },
+          "unload_chunk": {
+            "source_id": "0x25",
+            "target_id": "0x22",
+            "schema_equal": true
+          },
+          "game_state_change": {
+            "source_id": "0x26",
+            "target_id": "0x23",
+            "schema_equal": true
+          },
+          "game_test_highlight_pos": {
+            "source_id": "0x27",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "open_horse_window": {
+            "source_id": "0x28",
+            "target_id": "0x24",
+            "schema_equal": true
+          },
+          "hurt_animation": {
+            "source_id": "0x29",
+            "target_id": "0x25",
+            "schema_equal": true
+          },
+          "initialize_world_border": {
+            "source_id": "0x2a",
+            "target_id": "0x26",
+            "schema_equal": true
+          },
+          "keep_alive": {
+            "source_id": "0x2b",
+            "target_id": "0x27",
+            "schema_equal": true
+          },
+          "map_chunk": {
+            "source_id": "0x2c",
+            "target_id": "0x28",
+            "schema_equal": false
+          },
+          "world_event": {
+            "source_id": "0x2d",
+            "target_id": "0x29",
+            "schema_equal": true
+          },
+          "world_particles": {
+            "source_id": "0x2e",
+            "target_id": "0x2a",
+            "schema_equal": false
+          },
+          "update_light": {
+            "source_id": "0x2f",
+            "target_id": "0x2b",
+            "schema_equal": true
+          },
+          "login": {
+            "source_id": "0x30",
+            "target_id": "0x2c",
+            "schema_equal": false
+          },
+          "map": {
+            "source_id": "0x31",
+            "target_id": "0x2d",
+            "schema_equal": true
+          },
+          "trade_list": {
+            "source_id": "0x32",
+            "target_id": "0x2e",
+            "schema_equal": false
+          },
+          "rel_entity_move": {
+            "source_id": "0x33",
+            "target_id": "0x2f",
+            "schema_equal": true
+          },
+          "entity_move_look": {
+            "source_id": "0x34",
+            "target_id": "0x30",
+            "schema_equal": true
+          },
+          "move_minecart": {
+            "source_id": "0x35",
+            "target_id": "0x31",
+            "schema_equal": false
+          },
+          "entity_look": {
+            "source_id": "0x36",
+            "target_id": "0x32",
+            "schema_equal": true
+          },
+          "vehicle_move": {
+            "source_id": "0x37",
+            "target_id": "0x33",
+            "schema_equal": true
+          },
+          "open_book": {
+            "source_id": "0x38",
+            "target_id": "0x34",
+            "schema_equal": true
+          },
+          "open_window": {
+            "source_id": "0x39",
+            "target_id": "0x35",
+            "schema_equal": true
+          },
+          "open_sign_entity": {
+            "source_id": "0x3a",
+            "target_id": "0x36",
+            "schema_equal": true
+          },
+          "ping": {
+            "source_id": "0x3b",
+            "target_id": "0x37",
+            "schema_equal": true
+          },
+          "ping_response": {
+            "source_id": "0x3c",
+            "target_id": "0x38",
+            "schema_equal": true
+          },
+          "craft_recipe_response": {
+            "source_id": "0x3d",
+            "target_id": "0x39",
+            "schema_equal": false
+          },
+          "abilities": {
+            "source_id": "0x3e",
+            "target_id": "0x3a",
+            "schema_equal": true
+          },
+          "player_chat": {
+            "source_id": "0x3f",
+            "target_id": "0x3b",
+            "schema_equal": false
+          },
+          "end_combat_event": {
+            "source_id": "0x40",
+            "target_id": "0x3c",
+            "schema_equal": true
+          },
+          "enter_combat_event": {
+            "source_id": "0x41",
+            "target_id": "0x3d",
+            "schema_equal": true
+          },
+          "death_combat_event": {
+            "source_id": "0x42",
+            "target_id": "0x3e",
+            "schema_equal": true
+          },
+          "player_remove": {
+            "source_id": "0x43",
+            "target_id": "0x3f",
+            "schema_equal": true
+          },
+          "player_info": {
+            "source_id": "0x44",
+            "target_id": "0x40",
+            "schema_equal": false
+          },
+          "face_player": {
+            "source_id": "0x45",
+            "target_id": "0x41",
+            "schema_equal": true
+          },
+          "position": {
+            "source_id": "0x46",
+            "target_id": "0x42",
+            "schema_equal": true
+          },
+          "player_rotation": {
+            "source_id": "0x47",
+            "target_id": "0x43",
+            "schema_equal": false
+          },
+          "recipe_book_add": {
+            "source_id": "0x48",
+            "target_id": "0x44",
+            "schema_equal": false
+          },
+          "recipe_book_remove": {
+            "source_id": "0x49",
+            "target_id": "0x45",
+            "schema_equal": true
+          },
+          "recipe_book_settings": {
+            "source_id": "0x4a",
+            "target_id": "0x46",
+            "schema_equal": false
+          },
+          "entity_destroy": {
+            "source_id": "0x4b",
+            "target_id": "0x47",
+            "schema_equal": true
+          },
+          "remove_entity_effect": {
+            "source_id": "0x4c",
+            "target_id": "0x48",
+            "schema_equal": true
+          },
+          "reset_score": {
+            "source_id": "0x4d",
+            "target_id": "0x49",
+            "schema_equal": true
+          },
+          "remove_resource_pack": {
+            "source_id": "0x4e",
+            "target_id": "0x4a",
+            "schema_equal": true
+          },
+          "add_resource_pack": {
+            "source_id": "0x4f",
+            "target_id": "0x4b",
+            "schema_equal": true
+          },
+          "respawn": {
+            "source_id": "0x50",
+            "target_id": "0x4c",
+            "schema_equal": false
+          },
+          "entity_head_rotation": {
+            "source_id": "0x51",
+            "target_id": "0x4d",
+            "schema_equal": true
+          },
+          "multi_block_change": {
+            "source_id": "0x52",
+            "target_id": "0x4e",
+            "schema_equal": true
+          },
+          "select_advancement_tab": {
+            "source_id": "0x53",
+            "target_id": "0x4f",
+            "schema_equal": true
+          },
+          "server_data": {
+            "source_id": "0x54",
+            "target_id": "0x50",
+            "schema_equal": true
+          },
+          "action_bar": {
+            "source_id": "0x55",
+            "target_id": "0x51",
+            "schema_equal": true
+          },
+          "world_border_center": {
+            "source_id": "0x56",
+            "target_id": "0x52",
+            "schema_equal": true
+          },
+          "world_border_lerp_size": {
+            "source_id": "0x57",
+            "target_id": "0x53",
+            "schema_equal": true
+          },
+          "world_border_size": {
+            "source_id": "0x58",
+            "target_id": "0x54",
+            "schema_equal": true
+          },
+          "world_border_warning_delay": {
+            "source_id": "0x59",
+            "target_id": "0x55",
+            "schema_equal": true
+          },
+          "world_border_warning_reach": {
+            "source_id": "0x5a",
+            "target_id": "0x56",
+            "schema_equal": true
+          },
+          "camera": {
+            "source_id": "0x5b",
+            "target_id": "0x57",
+            "schema_equal": true
+          },
+          "update_view_position": {
+            "source_id": "0x5c",
+            "target_id": "0x58",
+            "schema_equal": true
+          },
+          "update_view_distance": {
+            "source_id": "0x5d",
+            "target_id": "0x59",
+            "schema_equal": true
+          },
+          "set_cursor_item": {
+            "source_id": "0x5e",
+            "target_id": "0x5a",
+            "schema_equal": false
+          },
+          "spawn_position": {
+            "source_id": "0x5f",
+            "target_id": "0x5b",
+            "schema_equal": false
+          },
+          "scoreboard_display_objective": {
+            "source_id": "0x60",
+            "target_id": "0x5c",
+            "schema_equal": true
+          },
+          "entity_metadata": {
+            "source_id": "0x61",
+            "target_id": "0x5d",
+            "schema_equal": false
+          },
+          "attach_entity": {
+            "source_id": "0x62",
+            "target_id": "0x5e",
+            "schema_equal": true
+          },
+          "entity_velocity": {
+            "source_id": "0x63",
+            "target_id": "0x5f",
+            "schema_equal": false
+          },
+          "entity_equipment": {
+            "source_id": "0x64",
+            "target_id": "0x60",
+            "schema_equal": false
+          },
+          "experience": {
+            "source_id": "0x65",
+            "target_id": "0x61",
+            "schema_equal": true
+          },
+          "update_health": {
+            "source_id": "0x66",
+            "target_id": "0x62",
+            "schema_equal": true
+          },
+          "held_item_slot": {
+            "source_id": "0x67",
+            "target_id": "0x63",
+            "schema_equal": true
+          },
+          "scoreboard_objective": {
+            "source_id": "0x68",
+            "target_id": "0x64",
+            "schema_equal": true
+          },
+          "set_passengers": {
+            "source_id": "0x69",
+            "target_id": "0x65",
+            "schema_equal": true
+          },
+          "set_player_inventory": {
+            "source_id": "0x6a",
+            "target_id": "0x66",
+            "schema_equal": false
+          },
+          "teams": {
+            "source_id": "0x6b",
+            "target_id": "0x67",
+            "schema_equal": false
+          },
+          "scoreboard_score": {
+            "source_id": "0x6c",
+            "target_id": "0x68",
+            "schema_equal": true
+          },
+          "simulation_distance": {
+            "source_id": "0x6d",
+            "target_id": "0x69",
+            "schema_equal": true
+          },
+          "set_title_subtitle": {
+            "source_id": "0x6e",
+            "target_id": "0x6a",
+            "schema_equal": true
+          },
+          "update_time": {
+            "source_id": "0x6f",
+            "target_id": "0x6b",
+            "schema_equal": true
+          },
+          "set_title_text": {
+            "source_id": "0x70",
+            "target_id": "0x6c",
+            "schema_equal": true
+          },
+          "set_title_time": {
+            "source_id": "0x71",
+            "target_id": "0x6d",
+            "schema_equal": true
+          },
+          "entity_sound_effect": {
+            "source_id": "0x72",
+            "target_id": "0x6e",
+            "schema_equal": false
+          },
+          "sound_effect": {
+            "source_id": "0x73",
+            "target_id": "0x6f",
+            "schema_equal": false
+          },
+          "start_configuration": {
+            "source_id": "0x74",
+            "target_id": "0x70",
+            "schema_equal": true
+          },
+          "stop_sound": {
+            "source_id": "0x75",
+            "target_id": "0x71",
+            "schema_equal": true
+          },
+          "store_cookie": {
+            "source_id": "0x76",
+            "target_id": "0x72",
+            "schema_equal": true
+          },
+          "system_chat": {
+            "source_id": "0x77",
+            "target_id": "0x73",
+            "schema_equal": true
+          },
+          "playerlist_header": {
+            "source_id": "0x78",
+            "target_id": "0x74",
+            "schema_equal": true
+          },
+          "nbt_query_response": {
+            "source_id": "0x79",
+            "target_id": "0x75",
+            "schema_equal": true
+          },
+          "collect": {
+            "source_id": "0x7a",
+            "target_id": "0x76",
+            "schema_equal": true
+          },
+          "entity_teleport": {
+            "source_id": "0x7b",
+            "target_id": "0x77",
+            "schema_equal": true
+          },
+          "test_instance_block_status": {
+            "source_id": "0x7c",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "set_ticking_state": {
+            "source_id": "0x7d",
+            "target_id": "0x78",
+            "schema_equal": true
+          },
+          "step_tick": {
+            "source_id": "0x7e",
+            "target_id": "0x79",
+            "schema_equal": true
+          },
+          "transfer": {
+            "source_id": "0x7f",
+            "target_id": "0x7a",
+            "schema_equal": true
+          },
+          "advancements": {
+            "source_id": "0x80",
+            "target_id": "0x7b",
+            "schema_equal": false
+          },
+          "entity_update_attributes": {
+            "source_id": "0x81",
+            "target_id": "0x7c",
+            "schema_equal": false
+          },
+          "entity_effect": {
+            "source_id": "0x82",
+            "target_id": "0x7d",
+            "schema_equal": true
+          },
+          "declare_recipes": {
+            "source_id": "0x83",
+            "target_id": "0x7e",
+            "schema_equal": false
+          },
+          "tags": {
+            "source_id": "0x84",
+            "target_id": "0x7f",
+            "schema_equal": true
+          },
+          "set_projectile_power": {
+            "source_id": "0x85",
+            "target_id": "0x80",
+            "schema_equal": true
+          },
+          "custom_report_details": {
+            "source_id": "0x86",
+            "target_id": "0x81",
+            "schema_equal": true
+          },
+          "server_links": {
+            "source_id": "0x87",
+            "target_id": "0x82",
+            "schema_equal": true
+          },
+          "tracked_waypoint": {
+            "source_id": "0x88",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "clear_dialog": {
+            "source_id": "0x89",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "show_dialog": {
+            "source_id": "0x8a",
+            "target_id": null,
+            "schema_equal": false
+          }
+        },
+        "play/toServer": {
+          "teleport_confirm": {
+            "source_id": "0x00",
+            "target_id": "0x00",
+            "schema_equal": true
+          },
+          "query_block_nbt": {
+            "source_id": "0x01",
+            "target_id": "0x01",
+            "schema_equal": true
+          },
+          "select_bundle_item": {
+            "source_id": "0x02",
+            "target_id": "0x02",
+            "schema_equal": true
+          },
+          "set_difficulty": {
+            "source_id": "0x03",
+            "target_id": "0x03",
+            "schema_equal": false
+          },
+          "change_gamemode": {
+            "source_id": "0x04",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "message_acknowledgement": {
+            "source_id": "0x05",
+            "target_id": "0x04",
+            "schema_equal": true
+          },
+          "chat_command": {
+            "source_id": "0x06",
+            "target_id": "0x05",
+            "schema_equal": true
+          },
+          "chat_command_signed": {
+            "source_id": "0x07",
+            "target_id": "0x06",
+            "schema_equal": false
+          },
+          "chat_message": {
+            "source_id": "0x08",
+            "target_id": "0x07",
+            "schema_equal": false
+          },
+          "chat_session_update": {
+            "source_id": "0x09",
+            "target_id": "0x08",
+            "schema_equal": true
+          },
+          "chunk_batch_received": {
+            "source_id": "0x0a",
+            "target_id": "0x09",
+            "schema_equal": true
+          },
+          "client_command": {
+            "source_id": "0x0b",
+            "target_id": "0x0a",
+            "schema_equal": true
+          },
+          "tick_end": {
+            "source_id": "0x0c",
+            "target_id": "0x0b",
+            "schema_equal": true
+          },
+          "settings": {
+            "source_id": "0x0d",
+            "target_id": "0x0c",
+            "schema_equal": true
+          },
+          "tab_complete": {
+            "source_id": "0x0e",
+            "target_id": "0x0d",
+            "schema_equal": true
+          },
+          "configuration_acknowledged": {
+            "source_id": "0x0f",
+            "target_id": "0x0e",
+            "schema_equal": true
+          },
+          "enchant_item": {
+            "source_id": "0x10",
+            "target_id": "0x0f",
+            "schema_equal": false
+          },
+          "window_click": {
+            "source_id": "0x11",
+            "target_id": "0x10",
+            "schema_equal": false
+          },
+          "close_window": {
+            "source_id": "0x12",
+            "target_id": "0x11",
+            "schema_equal": true
+          },
+          "set_slot_state": {
+            "source_id": "0x13",
+            "target_id": "0x12",
+            "schema_equal": true
+          },
+          "cookie_response": {
+            "source_id": "0x14",
+            "target_id": "0x13",
+            "schema_equal": true
+          },
+          "custom_payload": {
+            "source_id": "0x15",
+            "target_id": "0x14",
+            "schema_equal": true
+          },
+          "debug_subscription_request": {
+            "source_id": "0x16",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "edit_book": {
+            "source_id": "0x17",
+            "target_id": "0x16",
+            "schema_equal": true
+          },
+          "query_entity_nbt": {
+            "source_id": "0x18",
+            "target_id": "0x17",
+            "schema_equal": true
+          },
+          "use_entity": {
+            "source_id": "0x19",
+            "target_id": "0x18",
+            "schema_equal": true
+          },
+          "generate_structure": {
+            "source_id": "0x1a",
+            "target_id": "0x19",
+            "schema_equal": true
+          },
+          "keep_alive": {
+            "source_id": "0x1b",
+            "target_id": "0x1a",
+            "schema_equal": true
+          },
+          "lock_difficulty": {
+            "source_id": "0x1c",
+            "target_id": "0x1b",
+            "schema_equal": true
+          },
+          "position": {
+            "source_id": "0x1d",
+            "target_id": "0x1c",
+            "schema_equal": true
+          },
+          "position_look": {
+            "source_id": "0x1e",
+            "target_id": "0x1d",
+            "schema_equal": true
+          },
+          "look": {
+            "source_id": "0x1f",
+            "target_id": "0x1e",
+            "schema_equal": true
+          },
+          "flying": {
+            "source_id": "0x20",
+            "target_id": "0x1f",
+            "schema_equal": true
+          },
+          "vehicle_move": {
+            "source_id": "0x21",
+            "target_id": "0x20",
+            "schema_equal": true
+          },
+          "steer_boat": {
+            "source_id": "0x22",
+            "target_id": "0x21",
+            "schema_equal": true
+          },
+          "pick_item_from_block": {
+            "source_id": "0x23",
+            "target_id": "0x22",
+            "schema_equal": true
+          },
+          "pick_item_from_entity": {
+            "source_id": "0x24",
+            "target_id": "0x23",
+            "schema_equal": true
+          },
+          "ping_request": {
+            "source_id": "0x25",
+            "target_id": "0x24",
+            "schema_equal": true
+          },
+          "craft_recipe_request": {
+            "source_id": "0x26",
+            "target_id": "0x25",
+            "schema_equal": true
+          },
+          "abilities": {
+            "source_id": "0x27",
+            "target_id": "0x26",
+            "schema_equal": true
+          },
+          "block_dig": {
+            "source_id": "0x28",
+            "target_id": "0x27",
+            "schema_equal": true
+          },
+          "entity_action": {
+            "source_id": "0x29",
+            "target_id": "0x28",
+            "schema_equal": false
+          },
+          "player_input": {
+            "source_id": "0x2a",
+            "target_id": "0x29",
+            "schema_equal": true
+          },
+          "player_loaded": {
+            "source_id": "0x2b",
+            "target_id": "0x2a",
+            "schema_equal": true
+          },
+          "pong": {
+            "source_id": "0x2c",
+            "target_id": "0x2b",
+            "schema_equal": true
+          },
+          "recipe_book": {
+            "source_id": "0x2d",
+            "target_id": "0x2c",
+            "schema_equal": true
+          },
+          "displayed_recipe": {
+            "source_id": "0x2e",
+            "target_id": "0x2d",
+            "schema_equal": true
+          },
+          "name_item": {
+            "source_id": "0x2f",
+            "target_id": "0x2e",
+            "schema_equal": true
+          },
+          "resource_pack_receive": {
+            "source_id": "0x30",
+            "target_id": "0x2f",
+            "schema_equal": true
+          },
+          "advancement_tab": {
+            "source_id": "0x31",
+            "target_id": "0x30",
+            "schema_equal": true
+          },
+          "select_trade": {
+            "source_id": "0x32",
+            "target_id": "0x31",
+            "schema_equal": true
+          },
+          "set_beacon_effect": {
+            "source_id": "0x33",
+            "target_id": "0x32",
+            "schema_equal": true
+          },
+          "held_item_slot": {
+            "source_id": "0x34",
+            "target_id": "0x33",
+            "schema_equal": true
+          },
+          "update_command_block": {
+            "source_id": "0x35",
+            "target_id": "0x34",
+            "schema_equal": true
+          },
+          "update_command_block_minecart": {
+            "source_id": "0x36",
+            "target_id": "0x35",
+            "schema_equal": true
+          },
+          "set_creative_slot": {
+            "source_id": "0x37",
+            "target_id": "0x36",
+            "schema_equal": false
+          },
+          "update_jigsaw_block": {
+            "source_id": "0x38",
+            "target_id": "0x37",
+            "schema_equal": true
+          },
+          "update_structure_block": {
+            "source_id": "0x39",
+            "target_id": "0x38",
+            "schema_equal": false
+          },
+          "set_test_block": {
+            "source_id": "0x3a",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "update_sign": {
+            "source_id": "0x3b",
+            "target_id": "0x39",
+            "schema_equal": true
+          },
+          "arm_animation": {
+            "source_id": "0x3c",
+            "target_id": "0x3a",
+            "schema_equal": true
+          },
+          "spectate": {
+            "source_id": "0x3d",
+            "target_id": "0x3b",
+            "schema_equal": true
+          },
+          "test_instance_block_action": {
+            "source_id": "0x3e",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "block_place": {
+            "source_id": "0x3f",
+            "target_id": "0x3c",
+            "schema_equal": true
+          },
+          "use_item": {
+            "source_id": "0x40",
+            "target_id": "0x3d",
+            "schema_equal": true
+          },
+          "custom_click_action": {
+            "source_id": "0x41",
+            "target_id": null,
+            "schema_equal": false
+          }
+        }
+      }
+    },
+    "1.16.5": {
+      "version": {
+        "minecraftVersion": "1.16.5",
+        "version": 754,
+        "majorVersion": "1.16"
+      },
+      "states": {
+        "login/toClient": {
+          "disconnect": {
+            "source_id": "0x00",
+            "target_id": "0x00",
+            "schema_equal": true
+          },
+          "encryption_begin": {
+            "source_id": "0x01",
+            "target_id": "0x01",
+            "schema_equal": false
+          },
+          "success": {
+            "source_id": "0x02",
+            "target_id": "0x02",
+            "schema_equal": false
+          },
+          "compress": {
+            "source_id": "0x03",
+            "target_id": "0x03",
+            "schema_equal": true
+          },
+          "login_plugin_request": {
+            "source_id": "0x04",
+            "target_id": "0x04",
+            "schema_equal": true
+          },
+          "cookie_request": {
+            "source_id": "0x05",
+            "target_id": null,
+            "schema_equal": false
+          }
+        },
+        "login/toServer": {
+          "login_start": {
+            "source_id": "0x00",
+            "target_id": "0x00",
+            "schema_equal": false
+          },
+          "encryption_begin": {
+            "source_id": "0x01",
+            "target_id": "0x01",
+            "schema_equal": true
+          },
+          "login_plugin_response": {
+            "source_id": "0x02",
+            "target_id": "0x02",
+            "schema_equal": true
+          },
+          "login_acknowledged": {
+            "source_id": "0x03",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "cookie_response": {
+            "source_id": "0x04",
+            "target_id": null,
+            "schema_equal": false
+          }
+        },
+        "configuration/toClient": {
+          "cookie_request": {
+            "source_id": "0x00",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "custom_payload": {
+            "source_id": "0x01",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "disconnect": {
+            "source_id": "0x02",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "finish_configuration": {
+            "source_id": "0x03",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "keep_alive": {
+            "source_id": "0x04",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "ping": {
+            "source_id": "0x05",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "reset_chat": {
+            "source_id": "0x06",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "registry_data": {
+            "source_id": "0x07",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "remove_resource_pack": {
+            "source_id": "0x08",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "add_resource_pack": {
+            "source_id": "0x09",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "store_cookie": {
+            "source_id": "0x0a",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "transfer": {
+            "source_id": "0x0b",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "feature_flags": {
+            "source_id": "0x0c",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "tags": {
+            "source_id": "0x0d",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "select_known_packs": {
+            "source_id": "0x0e",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "custom_report_details": {
+            "source_id": "0x0f",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "server_links": {
+            "source_id": "0x10",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "clear_dialog": {
+            "source_id": "0x11",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "show_dialog": {
+            "source_id": "0x12",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "code_of_conduct": {
+            "source_id": "0x13",
+            "target_id": null,
+            "schema_equal": false
+          }
+        },
+        "configuration/toServer": {
+          "settings": {
+            "source_id": "0x00",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "cookie_response": {
+            "source_id": "0x01",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "custom_payload": {
+            "source_id": "0x02",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "finish_configuration": {
+            "source_id": "0x03",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "keep_alive": {
+            "source_id": "0x04",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "pong": {
+            "source_id": "0x05",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "resource_pack_receive": {
+            "source_id": "0x06",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "select_known_packs": {
+            "source_id": "0x07",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "custom_click_action": {
+            "source_id": "0x08",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "accept_code_of_conduct": {
+            "source_id": "0x09",
+            "target_id": null,
+            "schema_equal": false
+          }
+        },
+        "play/toClient": {
+          "bundle_delimiter": {
+            "source_id": "0x00",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "spawn_entity": {
+            "source_id": "0x01",
+            "target_id": "0x00",
+            "schema_equal": false
+          },
+          "animation": {
+            "source_id": "0x02",
+            "target_id": "0x05",
+            "schema_equal": true
+          },
+          "statistics": {
+            "source_id": "0x03",
+            "target_id": "0x06",
+            "schema_equal": true
+          },
+          "acknowledge_player_digging": {
+            "source_id": "0x04",
+            "target_id": "0x07",
+            "schema_equal": false
+          },
+          "block_break_animation": {
+            "source_id": "0x05",
+            "target_id": "0x08",
+            "schema_equal": true
+          },
+          "tile_entity_data": {
+            "source_id": "0x06",
+            "target_id": "0x09",
+            "schema_equal": false
+          },
+          "block_action": {
+            "source_id": "0x07",
+            "target_id": "0x0a",
+            "schema_equal": true
+          },
+          "block_change": {
+            "source_id": "0x08",
+            "target_id": "0x0b",
+            "schema_equal": true
+          },
+          "boss_bar": {
+            "source_id": "0x09",
+            "target_id": "0x0c",
+            "schema_equal": false
+          },
+          "difficulty": {
+            "source_id": "0x0a",
+            "target_id": "0x0d",
+            "schema_equal": false
+          },
+          "chunk_batch_finished": {
+            "source_id": "0x0b",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "chunk_batch_start": {
+            "source_id": "0x0c",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "chunk_biomes": {
+            "source_id": "0x0d",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "clear_titles": {
+            "source_id": "0x0e",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "tab_complete": {
+            "source_id": "0x0f",
+            "target_id": "0x0f",
+            "schema_equal": false
+          },
+          "declare_commands": {
+            "source_id": "0x10",
+            "target_id": "0x10",
+            "schema_equal": false
+          },
+          "close_window": {
+            "source_id": "0x11",
+            "target_id": "0x12",
+            "schema_equal": false
+          },
+          "window_items": {
+            "source_id": "0x12",
+            "target_id": "0x13",
+            "schema_equal": false
+          },
+          "craft_progress_bar": {
+            "source_id": "0x13",
+            "target_id": "0x14",
+            "schema_equal": false
+          },
+          "set_slot": {
+            "source_id": "0x14",
+            "target_id": "0x15",
+            "schema_equal": false
+          },
+          "cookie_request": {
+            "source_id": "0x15",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "set_cooldown": {
+            "source_id": "0x16",
+            "target_id": "0x16",
+            "schema_equal": false
+          },
+          "chat_suggestions": {
+            "source_id": "0x17",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "custom_payload": {
+            "source_id": "0x18",
+            "target_id": "0x17",
+            "schema_equal": true
+          },
+          "damage_event": {
+            "source_id": "0x19",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "debug_block_value": {
+            "source_id": "0x1a",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "debug_chunk_value": {
+            "source_id": "0x1b",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "debug_entity_value": {
+            "source_id": "0x1c",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "debug_event": {
+            "source_id": "0x1d",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "debug_sample": {
+            "source_id": "0x1e",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "hide_message": {
+            "source_id": "0x1f",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "kick_disconnect": {
+            "source_id": "0x20",
+            "target_id": "0x19",
+            "schema_equal": false
+          },
+          "profileless_chat": {
+            "source_id": "0x21",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "entity_status": {
+            "source_id": "0x22",
+            "target_id": "0x1a",
+            "schema_equal": true
+          },
+          "sync_entity_position": {
+            "source_id": "0x23",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "explosion": {
+            "source_id": "0x24",
+            "target_id": "0x1b",
+            "schema_equal": false
+          },
+          "unload_chunk": {
+            "source_id": "0x25",
+            "target_id": "0x1c",
+            "schema_equal": false
+          },
+          "game_state_change": {
+            "source_id": "0x26",
+            "target_id": "0x1d",
+            "schema_equal": false
+          },
+          "game_test_highlight_pos": {
+            "source_id": "0x27",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "open_horse_window": {
+            "source_id": "0x28",
+            "target_id": "0x1e",
+            "schema_equal": false
+          },
+          "hurt_animation": {
+            "source_id": "0x29",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "initialize_world_border": {
+            "source_id": "0x2a",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "keep_alive": {
+            "source_id": "0x2b",
+            "target_id": "0x1f",
+            "schema_equal": true
+          },
+          "map_chunk": {
+            "source_id": "0x2c",
+            "target_id": "0x20",
+            "schema_equal": false
+          },
+          "world_event": {
+            "source_id": "0x2d",
+            "target_id": "0x21",
+            "schema_equal": true
+          },
+          "world_particles": {
+            "source_id": "0x2e",
+            "target_id": "0x22",
+            "schema_equal": false
+          },
+          "update_light": {
+            "source_id": "0x2f",
+            "target_id": "0x23",
+            "schema_equal": false
+          },
+          "login": {
+            "source_id": "0x30",
+            "target_id": "0x24",
+            "schema_equal": false
+          },
+          "map": {
+            "source_id": "0x31",
+            "target_id": "0x25",
+            "schema_equal": false
+          },
+          "trade_list": {
+            "source_id": "0x32",
+            "target_id": "0x26",
+            "schema_equal": false
+          },
+          "rel_entity_move": {
+            "source_id": "0x33",
+            "target_id": "0x27",
+            "schema_equal": true
+          },
+          "entity_move_look": {
+            "source_id": "0x34",
+            "target_id": "0x28",
+            "schema_equal": true
+          },
+          "move_minecart": {
+            "source_id": "0x35",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "entity_look": {
+            "source_id": "0x36",
+            "target_id": "0x29",
+            "schema_equal": true
+          },
+          "vehicle_move": {
+            "source_id": "0x37",
+            "target_id": "0x2b",
+            "schema_equal": true
+          },
+          "open_book": {
+            "source_id": "0x38",
+            "target_id": "0x2c",
+            "schema_equal": true
+          },
+          "open_window": {
+            "source_id": "0x39",
+            "target_id": "0x2d",
+            "schema_equal": false
+          },
+          "open_sign_entity": {
+            "source_id": "0x3a",
+            "target_id": "0x2e",
+            "schema_equal": false
+          },
+          "ping": {
+            "source_id": "0x3b",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "ping_response": {
+            "source_id": "0x3c",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "craft_recipe_response": {
+            "source_id": "0x3d",
+            "target_id": "0x2f",
+            "schema_equal": false
+          },
+          "abilities": {
+            "source_id": "0x3e",
+            "target_id": "0x30",
+            "schema_equal": true
+          },
+          "player_chat": {
+            "source_id": "0x3f",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "end_combat_event": {
+            "source_id": "0x40",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "enter_combat_event": {
+            "source_id": "0x41",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "death_combat_event": {
+            "source_id": "0x42",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "player_remove": {
+            "source_id": "0x43",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "player_info": {
+            "source_id": "0x44",
+            "target_id": "0x32",
+            "schema_equal": false
+          },
+          "face_player": {
+            "source_id": "0x45",
+            "target_id": "0x33",
+            "schema_equal": false
+          },
+          "position": {
+            "source_id": "0x46",
+            "target_id": "0x34",
+            "schema_equal": false
+          },
+          "player_rotation": {
+            "source_id": "0x47",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "recipe_book_add": {
+            "source_id": "0x48",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "recipe_book_remove": {
+            "source_id": "0x49",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "recipe_book_settings": {
+            "source_id": "0x4a",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "entity_destroy": {
+            "source_id": "0x4b",
+            "target_id": "0x36",
+            "schema_equal": true
+          },
+          "remove_entity_effect": {
+            "source_id": "0x4c",
+            "target_id": "0x37",
+            "schema_equal": false
+          },
+          "reset_score": {
+            "source_id": "0x4d",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "remove_resource_pack": {
+            "source_id": "0x4e",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "add_resource_pack": {
+            "source_id": "0x4f",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "respawn": {
+            "source_id": "0x50",
+            "target_id": "0x39",
+            "schema_equal": false
+          },
+          "entity_head_rotation": {
+            "source_id": "0x51",
+            "target_id": "0x3a",
+            "schema_equal": true
+          },
+          "multi_block_change": {
+            "source_id": "0x52",
+            "target_id": "0x3b",
+            "schema_equal": false
+          },
+          "select_advancement_tab": {
+            "source_id": "0x53",
+            "target_id": "0x3c",
+            "schema_equal": true
+          },
+          "server_data": {
+            "source_id": "0x54",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "action_bar": {
+            "source_id": "0x55",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "world_border_center": {
+            "source_id": "0x56",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "world_border_lerp_size": {
+            "source_id": "0x57",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "world_border_size": {
+            "source_id": "0x58",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "world_border_warning_delay": {
+            "source_id": "0x59",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "world_border_warning_reach": {
+            "source_id": "0x5a",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "camera": {
+            "source_id": "0x5b",
+            "target_id": "0x3e",
+            "schema_equal": true
+          },
+          "update_view_position": {
+            "source_id": "0x5c",
+            "target_id": "0x40",
+            "schema_equal": true
+          },
+          "update_view_distance": {
+            "source_id": "0x5d",
+            "target_id": "0x41",
+            "schema_equal": true
+          },
+          "set_cursor_item": {
+            "source_id": "0x5e",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "spawn_position": {
+            "source_id": "0x5f",
+            "target_id": "0x42",
+            "schema_equal": false
+          },
+          "scoreboard_display_objective": {
+            "source_id": "0x60",
+            "target_id": "0x43",
+            "schema_equal": false
+          },
+          "entity_metadata": {
+            "source_id": "0x61",
+            "target_id": "0x44",
+            "schema_equal": false
+          },
+          "attach_entity": {
+            "source_id": "0x62",
+            "target_id": "0x45",
+            "schema_equal": true
+          },
+          "entity_velocity": {
+            "source_id": "0x63",
+            "target_id": "0x46",
+            "schema_equal": false
+          },
+          "entity_equipment": {
+            "source_id": "0x64",
+            "target_id": "0x47",
+            "schema_equal": false
+          },
+          "experience": {
+            "source_id": "0x65",
+            "target_id": "0x48",
+            "schema_equal": true
+          },
+          "update_health": {
+            "source_id": "0x66",
+            "target_id": "0x49",
+            "schema_equal": true
+          },
+          "held_item_slot": {
+            "source_id": "0x67",
+            "target_id": "0x3f",
+            "schema_equal": false
+          },
+          "scoreboard_objective": {
+            "source_id": "0x68",
+            "target_id": "0x4a",
+            "schema_equal": false
+          },
+          "set_passengers": {
+            "source_id": "0x69",
+            "target_id": "0x4b",
+            "schema_equal": true
+          },
+          "set_player_inventory": {
+            "source_id": "0x6a",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "teams": {
+            "source_id": "0x6b",
+            "target_id": "0x4c",
+            "schema_equal": false
+          },
+          "scoreboard_score": {
+            "source_id": "0x6c",
+            "target_id": "0x4d",
+            "schema_equal": false
+          },
+          "simulation_distance": {
+            "source_id": "0x6d",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "set_title_subtitle": {
+            "source_id": "0x6e",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "update_time": {
+            "source_id": "0x6f",
+            "target_id": "0x4e",
+            "schema_equal": false
+          },
+          "set_title_text": {
+            "source_id": "0x70",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "set_title_time": {
+            "source_id": "0x71",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "entity_sound_effect": {
+            "source_id": "0x72",
+            "target_id": "0x50",
+            "schema_equal": false
+          },
+          "sound_effect": {
+            "source_id": "0x73",
+            "target_id": "0x51",
+            "schema_equal": false
+          },
+          "start_configuration": {
+            "source_id": "0x74",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "stop_sound": {
+            "source_id": "0x75",
+            "target_id": "0x52",
+            "schema_equal": true
+          },
+          "store_cookie": {
+            "source_id": "0x76",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "system_chat": {
+            "source_id": "0x77",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "playerlist_header": {
+            "source_id": "0x78",
+            "target_id": "0x53",
+            "schema_equal": false
+          },
+          "nbt_query_response": {
+            "source_id": "0x79",
+            "target_id": "0x54",
+            "schema_equal": false
+          },
+          "collect": {
+            "source_id": "0x7a",
+            "target_id": "0x55",
+            "schema_equal": true
+          },
+          "entity_teleport": {
+            "source_id": "0x7b",
+            "target_id": "0x56",
+            "schema_equal": false
+          },
+          "test_instance_block_status": {
+            "source_id": "0x7c",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "set_ticking_state": {
+            "source_id": "0x7d",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "step_tick": {
+            "source_id": "0x7e",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "transfer": {
+            "source_id": "0x7f",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "advancements": {
+            "source_id": "0x80",
+            "target_id": "0x57",
+            "schema_equal": false
+          },
+          "entity_update_attributes": {
+            "source_id": "0x81",
+            "target_id": "0x58",
+            "schema_equal": false
+          },
+          "entity_effect": {
+            "source_id": "0x82",
+            "target_id": "0x59",
+            "schema_equal": false
+          },
+          "declare_recipes": {
+            "source_id": "0x83",
+            "target_id": "0x5a",
+            "schema_equal": false
+          },
+          "tags": {
+            "source_id": "0x84",
+            "target_id": "0x5b",
+            "schema_equal": false
+          },
+          "set_projectile_power": {
+            "source_id": "0x85",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "custom_report_details": {
+            "source_id": "0x86",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "server_links": {
+            "source_id": "0x87",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "tracked_waypoint": {
+            "source_id": "0x88",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "clear_dialog": {
+            "source_id": "0x89",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "show_dialog": {
+            "source_id": "0x8a",
+            "target_id": null,
+            "schema_equal": false
+          }
+        },
+        "play/toServer": {
+          "teleport_confirm": {
+            "source_id": "0x00",
+            "target_id": "0x00",
+            "schema_equal": true
+          },
+          "query_block_nbt": {
+            "source_id": "0x01",
+            "target_id": "0x01",
+            "schema_equal": true
+          },
+          "select_bundle_item": {
+            "source_id": "0x02",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "set_difficulty": {
+            "source_id": "0x03",
+            "target_id": "0x02",
+            "schema_equal": false
+          },
+          "change_gamemode": {
+            "source_id": "0x04",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "message_acknowledgement": {
+            "source_id": "0x05",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "chat_command": {
+            "source_id": "0x06",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "chat_command_signed": {
+            "source_id": "0x07",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "chat_message": {
+            "source_id": "0x08",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "chat_session_update": {
+            "source_id": "0x09",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "chunk_batch_received": {
+            "source_id": "0x0a",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "client_command": {
+            "source_id": "0x0b",
+            "target_id": "0x04",
+            "schema_equal": true
+          },
+          "tick_end": {
+            "source_id": "0x0c",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "settings": {
+            "source_id": "0x0d",
+            "target_id": "0x05",
+            "schema_equal": false
+          },
+          "tab_complete": {
+            "source_id": "0x0e",
+            "target_id": "0x06",
+            "schema_equal": true
+          },
+          "configuration_acknowledged": {
+            "source_id": "0x0f",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "enchant_item": {
+            "source_id": "0x10",
+            "target_id": "0x08",
+            "schema_equal": false
+          },
+          "window_click": {
+            "source_id": "0x11",
+            "target_id": "0x09",
+            "schema_equal": false
+          },
+          "close_window": {
+            "source_id": "0x12",
+            "target_id": "0x0a",
+            "schema_equal": false
+          },
+          "set_slot_state": {
+            "source_id": "0x13",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "cookie_response": {
+            "source_id": "0x14",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "custom_payload": {
+            "source_id": "0x15",
+            "target_id": "0x0b",
+            "schema_equal": true
+          },
+          "debug_subscription_request": {
+            "source_id": "0x16",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "edit_book": {
+            "source_id": "0x17",
+            "target_id": "0x0c",
+            "schema_equal": false
+          },
+          "query_entity_nbt": {
+            "source_id": "0x18",
+            "target_id": "0x0d",
+            "schema_equal": true
+          },
+          "use_entity": {
+            "source_id": "0x19",
+            "target_id": "0x0e",
+            "schema_equal": true
+          },
+          "generate_structure": {
+            "source_id": "0x1a",
+            "target_id": "0x0f",
+            "schema_equal": true
+          },
+          "keep_alive": {
+            "source_id": "0x1b",
+            "target_id": "0x10",
+            "schema_equal": true
+          },
+          "lock_difficulty": {
+            "source_id": "0x1c",
+            "target_id": "0x11",
+            "schema_equal": true
+          },
+          "position": {
+            "source_id": "0x1d",
+            "target_id": "0x12",
+            "schema_equal": false
+          },
+          "position_look": {
+            "source_id": "0x1e",
+            "target_id": "0x13",
+            "schema_equal": false
+          },
+          "look": {
+            "source_id": "0x1f",
+            "target_id": "0x14",
+            "schema_equal": false
+          },
+          "flying": {
+            "source_id": "0x20",
+            "target_id": "0x15",
+            "schema_equal": false
+          },
+          "vehicle_move": {
+            "source_id": "0x21",
+            "target_id": "0x16",
+            "schema_equal": false
+          },
+          "steer_boat": {
+            "source_id": "0x22",
+            "target_id": "0x17",
+            "schema_equal": true
+          },
+          "pick_item_from_block": {
+            "source_id": "0x23",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "pick_item_from_entity": {
+            "source_id": "0x24",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "ping_request": {
+            "source_id": "0x25",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "craft_recipe_request": {
+            "source_id": "0x26",
+            "target_id": "0x19",
+            "schema_equal": false
+          },
+          "abilities": {
+            "source_id": "0x27",
+            "target_id": "0x1a",
+            "schema_equal": true
+          },
+          "block_dig": {
+            "source_id": "0x28",
+            "target_id": "0x1b",
+            "schema_equal": false
+          },
+          "entity_action": {
+            "source_id": "0x29",
+            "target_id": "0x1c",
+            "schema_equal": false
+          },
+          "player_input": {
+            "source_id": "0x2a",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "player_loaded": {
+            "source_id": "0x2b",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "pong": {
+            "source_id": "0x2c",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "recipe_book": {
+            "source_id": "0x2d",
+            "target_id": "0x1e",
+            "schema_equal": true
+          },
+          "displayed_recipe": {
+            "source_id": "0x2e",
+            "target_id": "0x1f",
+            "schema_equal": false
+          },
+          "name_item": {
+            "source_id": "0x2f",
+            "target_id": "0x20",
+            "schema_equal": true
+          },
+          "resource_pack_receive": {
+            "source_id": "0x30",
+            "target_id": "0x21",
+            "schema_equal": false
+          },
+          "advancement_tab": {
+            "source_id": "0x31",
+            "target_id": "0x22",
+            "schema_equal": true
+          },
+          "select_trade": {
+            "source_id": "0x32",
+            "target_id": "0x23",
+            "schema_equal": false
+          },
+          "set_beacon_effect": {
+            "source_id": "0x33",
+            "target_id": "0x24",
+            "schema_equal": false
+          },
+          "held_item_slot": {
+            "source_id": "0x34",
+            "target_id": "0x25",
+            "schema_equal": true
+          },
+          "update_command_block": {
+            "source_id": "0x35",
+            "target_id": "0x26",
+            "schema_equal": true
+          },
+          "update_command_block_minecart": {
+            "source_id": "0x36",
+            "target_id": "0x27",
+            "schema_equal": true
+          },
+          "set_creative_slot": {
+            "source_id": "0x37",
+            "target_id": "0x28",
+            "schema_equal": false
+          },
+          "update_jigsaw_block": {
+            "source_id": "0x38",
+            "target_id": "0x29",
+            "schema_equal": false
+          },
+          "update_structure_block": {
+            "source_id": "0x39",
+            "target_id": "0x2a",
+            "schema_equal": false
+          },
+          "set_test_block": {
+            "source_id": "0x3a",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "update_sign": {
+            "source_id": "0x3b",
+            "target_id": "0x2b",
+            "schema_equal": false
+          },
+          "arm_animation": {
+            "source_id": "0x3c",
+            "target_id": "0x2c",
+            "schema_equal": true
+          },
+          "spectate": {
+            "source_id": "0x3d",
+            "target_id": "0x2d",
+            "schema_equal": true
+          },
+          "test_instance_block_action": {
+            "source_id": "0x3e",
+            "target_id": null,
+            "schema_equal": false
+          },
+          "block_place": {
+            "source_id": "0x3f",
+            "target_id": "0x2e",
+            "schema_equal": false
+          },
+          "use_item": {
+            "source_id": "0x40",
+            "target_id": "0x2f",
+            "schema_equal": false
+          },
+          "custom_click_action": {
+            "source_id": "0x41",
+            "target_id": null,
+            "schema_equal": false
+          }
+        }
+      }
+    },
+    "26.3": {
+      "status": "schema unavailable; do not guess protocol number"
+    }
+  }
+}
